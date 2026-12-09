@@ -34,7 +34,10 @@ PALABRAS_CLAVE = {
         "Rate limit exceeded",         # Superación de peticiones permitidas (ataques de fuerza bruta/bots).
         "DDoS attack mitigated",       # Denegación de servicio distribuido bloqueada por perimetrales.
         "Suspicious redirect",         # Redirección web maliciosa hacia sitios de phishing.
-        "File dropped in temp"         # Creación de ejecutables en carpetas temporales (infección inicial).
+        "File dropped in temp",         # Creación de ejecutables en carpetas temporales (infección inicial).
+        "Credenciales incorrectas", # Intento de acceso con usuario clave incorrectas(posible fuerza bruta)
+        "Puerto no autorizado escaneado", # Sondeo de puertos para ver que servicios estan abiertos
+        "Alto uso de memoria" # Consumo anormal de memoria (posible saturacion o marlware)
     ]
 }
 LISTA_IPS = [
