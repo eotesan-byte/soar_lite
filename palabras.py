@@ -8,7 +8,12 @@ PALABRAS_CLAVE = {
         "Unauthorized root access",# Acceso ilícito con privilegios máximos de administrador.
         "Malware signature matched",# Coincidencia confirmada con una firma de troyano o código malicioso.
         "Reverse shell established",# Conexión saliente maliciosa que otorga una consola de comandos interactiva.
-        "Mass file modification"    # Patrón típico de ransomware cifrando carpetas masivamente.
+        "Mass file modification", # Patrón tipico de ransomware cifrando carpetas masivamente
+        "Inyeccion SQL", #Versión en español de SQL inyection.
+        "Desbordamiento de búfer", # Datos que se salen de su zona de memoria para ejecutar código.
+        "Acceso root no autorizado"# Versión en español de Unathorized root access.
+    
+                    
     ],
     "HIGH": [
         "Failed password for root",       # Intentos repetidos de fuerza bruta a la cuenta del superusuario.
