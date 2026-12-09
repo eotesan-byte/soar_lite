@@ -8,3 +8,6 @@ logs_servidor.txt
 firewall_block.txt
 reporte_seguridad.txt
 reporte_final.txt
+soar.db
+reporte_agente.json
+repomix-output.xml
